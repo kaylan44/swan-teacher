@@ -110,6 +110,42 @@ export default function Lessons() {
           </FadeIn>
         </div>
 
+        {/* Follow-up block */}
+        <FadeIn delay={0.25}>
+          <div className="bg-primary-50 border border-primary-100 rounded-3xl p-8 mb-6">
+            <h3 className="font-display text-2xl font-bold text-neutral-900 mb-3">
+              {t.lessons.followUp.title}
+            </h3>
+            <p className="text-neutral-600 text-sm leading-relaxed mb-4">
+              {t.lessons.followUp.intro}
+            </p>
+            <p className="text-neutral-700 text-sm font-medium mb-3">
+              {t.lessons.followUp.formatsIntro}
+            </p>
+            <ul className="space-y-2 mb-6">
+              {t.lessons.followUp.formats.map((item, i) => (
+                <li key={i} className="flex items-start gap-3">
+                  <span className="mt-0.5 flex-shrink-0 w-5 h-5 bg-primary-100 rounded-full flex items-center justify-center text-primary-600 text-xs font-bold">
+                    ✓
+                  </span>
+                  <span className="text-sm text-neutral-600 leading-relaxed">{item}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="border-t border-primary-100 pt-5">
+              <h4 className="font-semibold text-neutral-900 text-base mb-2">
+                {t.lessons.followUp.parentsTitle}
+              </h4>
+              <p className="text-neutral-600 text-sm leading-relaxed mb-2">
+                {t.lessons.followUp.parentsText}
+              </p>
+              <p className="text-neutral-600 text-sm leading-relaxed">
+                {t.lessons.followUp.parentsExtra}
+              </p>
+            </div>
+          </div>
+        </FadeIn>
+
         {/* Footer info */}
         <FadeIn delay={0.3}>
           <div className="bg-neutral-50 rounded-2xl p-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
