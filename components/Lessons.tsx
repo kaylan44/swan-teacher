@@ -47,7 +47,7 @@ export default function Lessons() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
           {/* French Lessons */}
           <FadeIn delay={0.1}>
-            <div className="bg-primary-50 rounded-3xl p-8 h-full border-2 border-primary-100 hover:border-primary-200 hover:shadow-lg transition-all">
+            <div className="bg-primary-100 rounded-3xl p-8 h-full border-2 border-primary-200 hover:border-primary-300 hover:shadow-lg transition-all">
               <span className="inline-flex items-center bg-white text-primary-700 text-xs font-bold px-3 py-1 rounded-full mb-4 shadow-sm">
                 {t.lessons.french.tag}
               </span>
@@ -82,7 +82,7 @@ export default function Lessons() {
 
           {/* English Lessons */}
           <FadeIn delay={0.2}>
-            <div className="bg-primary-50 rounded-3xl p-8 h-full border-2 border-primary-100 hover:border-primary-200 hover:shadow-lg transition-all">
+            <div className="bg-primary-100 rounded-3xl p-8 h-full border-2 border-primary-200 hover:border-primary-300 hover:shadow-lg transition-all">
               <span className="inline-flex items-center bg-white text-primary-700 text-xs font-bold px-3 py-1 rounded-full mb-4 shadow-sm">
                 {t.lessons.english.tag}
               </span>
