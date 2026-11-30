@@ -47,21 +47,21 @@ export default function Lessons() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
           {/* French Lessons */}
           <FadeIn delay={0.1}>
-            <div className="card p-8 h-full border-2 border-primary-100 hover:border-primary-300 hover:shadow-lg transition-all">
-              <span className="inline-flex items-center bg-primary-50 text-primary-700 text-xs font-bold px-3 py-1 rounded-full mb-4">
+            <div className="bg-primary-50 rounded-3xl p-8 h-full border-2 border-primary-100 hover:border-primary-200 hover:shadow-lg transition-all">
+              <span className="inline-flex items-center bg-white text-primary-700 text-xs font-bold px-3 py-1 rounded-full mb-4 shadow-sm">
                 {t.lessons.french.tag}
               </span>
-              <div className="text-4xl mb-3">🇫🇷</div>
+              <div className="text-6xl mb-3">🇫🇷</div>
               <h3 className="font-display text-3xl font-bold text-neutral-900 mb-2">
                 {t.lessons.french.title}
               </h3>
-              <p className="text-neutral-400 text-sm mb-6 font-medium">
+              <p className="text-neutral-500 text-sm mb-6 font-medium">
                 {t.lessons.french.for}
               </p>
               <ul className="space-y-3">
                 {t.lessons.french.points.map((point, i) => (
                   <li key={i} className="flex items-start gap-3">
-                    <span className="mt-0.5 flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center text-primary-600 text-xs">
+                    <span className="mt-0.5 flex-shrink-0 w-5 h-5 bg-white rounded-full flex items-center justify-center text-primary-600 text-xs shadow-sm">
                       ✓
                     </span>
                     <span className={`text-sm text-neutral-600 leading-relaxed${i === 0 ? " font-bold text-neutral-800" : ""}`}>{point}</span>
@@ -82,21 +82,21 @@ export default function Lessons() {
 
           {/* English Lessons */}
           <FadeIn delay={0.2}>
-            <div className="card p-8 h-full border-2 border-primary-100 hover:border-primary-300 hover:shadow-lg transition-all">
-              <span className="inline-flex items-center bg-primary-50 text-primary-700 text-xs font-bold px-3 py-1 rounded-full mb-4">
+            <div className="bg-primary-50 rounded-3xl p-8 h-full border-2 border-primary-100 hover:border-primary-200 hover:shadow-lg transition-all">
+              <span className="inline-flex items-center bg-white text-primary-700 text-xs font-bold px-3 py-1 rounded-full mb-4 shadow-sm">
                 {t.lessons.english.tag}
               </span>
-              <div className="text-4xl mb-3">🇬🇧</div>
+              <div className="text-6xl mb-3">🇬🇧</div>
               <h3 className="font-display text-3xl font-bold text-neutral-900 mb-2">
                 {t.lessons.english.title}
               </h3>
-              <p className="text-neutral-400 text-sm mb-6 font-medium">
+              <p className="text-neutral-500 text-sm mb-6 font-medium">
                 {t.lessons.english.for}
               </p>
               <ul className="space-y-3">
                 {t.lessons.english.points.map((point, i) => (
                   <li key={i} className="flex items-start gap-3">
-                    <span className="mt-0.5 flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center text-primary-600 text-xs">
+                    <span className="mt-0.5 flex-shrink-0 w-5 h-5 bg-white rounded-full flex items-center justify-center text-primary-600 text-xs shadow-sm">
                       ✓
                     </span>
                     <span className={`text-sm text-neutral-600 leading-relaxed${i === 0 ? " font-bold text-neutral-800" : ""}`}>{point}</span>
