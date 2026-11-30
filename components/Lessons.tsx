@@ -47,71 +47,79 @@ export default function Lessons() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
           {/* French Lessons */}
           <FadeIn delay={0.1}>
-            <div className="bg-primary-100 rounded-3xl p-8 h-full border-2 border-primary-200 hover:border-primary-300 hover:shadow-lg transition-all">
-              <span className="inline-flex items-center bg-white text-primary-700 text-xs font-bold px-3 py-1 rounded-full mb-4 shadow-sm">
-                {t.lessons.french.tag}
-              </span>
-              <div className="text-6xl mb-3">🇫🇷</div>
-              <h3 className="font-display text-3xl font-bold text-neutral-900 mb-2">
-                {t.lessons.french.title}
-              </h3>
-              <p className="text-neutral-500 text-sm mb-6 font-medium">
-                {t.lessons.french.for}
-              </p>
-              <ul className="space-y-3">
-                {t.lessons.french.points.map((point, i) => (
-                  <li key={i} className="flex items-start gap-3">
-                    <span className="mt-0.5 flex-shrink-0 w-5 h-5 bg-white rounded-full flex items-center justify-center text-primary-600 text-xs shadow-sm">
-                      ✓
-                    </span>
-                    <span className={`text-sm text-neutral-600 leading-relaxed${i === 0 ? " font-bold text-neutral-800" : ""}`}>{point}</span>
-                  </li>
-                ))}
-              </ul>
-              <a
-                href={whatsappLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-8 btn-primary text-sm w-full justify-center"
-                onClick={() => trackWhatsApp("lessons_french")}
-              >
-                {t.lessons.ctaFrench}
-              </a>
+            <div className="relative bg-gradient-to-br from-primary-600 to-primary-700 rounded-3xl p-8 text-white overflow-hidden h-full">
+              <div className="absolute top-0 right-0 w-48 h-48 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2" />
+              <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2" />
+              <div className="relative z-10">
+                <span className="inline-flex items-center bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full mb-4">
+                  {t.lessons.french.tag}
+                </span>
+                <div className="text-6xl mb-3">🇫🇷</div>
+                <h3 className="font-display text-3xl font-bold mb-2">
+                  {t.lessons.french.title}
+                </h3>
+                <p className="text-primary-200 text-sm mb-6 font-medium">
+                  {t.lessons.french.for}
+                </p>
+                <ul className="space-y-3">
+                  {t.lessons.french.points.map((point, i) => (
+                    <li key={i} className="flex items-start gap-3">
+                      <span className="mt-0.5 flex-shrink-0 w-5 h-5 bg-white/20 rounded-full flex items-center justify-center text-xs">
+                        ✓
+                      </span>
+                      <span className={`text-sm leading-relaxed${i === 0 ? " font-bold" : ""}`}>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href={whatsappLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-8 inline-flex items-center justify-center gap-2 w-full bg-white text-primary-700 font-semibold px-5 py-2.5 rounded-full text-sm hover:bg-primary-50 transition-colors shadow-md"
+                  onClick={() => trackWhatsApp("lessons_french")}
+                >
+                  {t.lessons.ctaFrench}
+                </a>
+              </div>
             </div>
           </FadeIn>
 
           {/* English Lessons */}
           <FadeIn delay={0.2}>
-            <div className="bg-primary-100 rounded-3xl p-8 h-full border-2 border-primary-200 hover:border-primary-300 hover:shadow-lg transition-all">
-              <span className="inline-flex items-center bg-white text-primary-700 text-xs font-bold px-3 py-1 rounded-full mb-4 shadow-sm">
-                {t.lessons.english.tag}
-              </span>
-              <div className="text-6xl mb-3">🇬🇧</div>
-              <h3 className="font-display text-3xl font-bold text-neutral-900 mb-2">
-                {t.lessons.english.title}
-              </h3>
-              <p className="text-neutral-500 text-sm mb-6 font-medium">
-                {t.lessons.english.for}
-              </p>
-              <ul className="space-y-3">
-                {t.lessons.english.points.map((point, i) => (
-                  <li key={i} className="flex items-start gap-3">
-                    <span className="mt-0.5 flex-shrink-0 w-5 h-5 bg-white rounded-full flex items-center justify-center text-primary-600 text-xs shadow-sm">
-                      ✓
-                    </span>
-                    <span className={`text-sm text-neutral-600 leading-relaxed${i === 0 ? " font-bold text-neutral-800" : ""}`}>{point}</span>
-                  </li>
-                ))}
-              </ul>
-              <a
-                href={whatsappLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-8 btn-primary text-sm w-full justify-center"
-                onClick={() => trackWhatsApp("lessons_english")}
-              >
-                {t.lessons.ctaEnglish}
-              </a>
+            <div className="relative bg-gradient-to-br from-primary-600 to-primary-700 rounded-3xl p-8 text-white overflow-hidden h-full">
+              <div className="absolute top-0 right-0 w-48 h-48 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2" />
+              <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2" />
+              <div className="relative z-10">
+                <span className="inline-flex items-center bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full mb-4">
+                  {t.lessons.english.tag}
+                </span>
+                <div className="text-6xl mb-3">🇬🇧</div>
+                <h3 className="font-display text-3xl font-bold mb-2">
+                  {t.lessons.english.title}
+                </h3>
+                <p className="text-primary-200 text-sm mb-6 font-medium">
+                  {t.lessons.english.for}
+                </p>
+                <ul className="space-y-3">
+                  {t.lessons.english.points.map((point, i) => (
+                    <li key={i} className="flex items-start gap-3">
+                      <span className="mt-0.5 flex-shrink-0 w-5 h-5 bg-white/20 rounded-full flex items-center justify-center text-xs">
+                        ✓
+                      </span>
+                      <span className={`text-sm leading-relaxed${i === 0 ? " font-bold" : ""}`}>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href={whatsappLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-8 inline-flex items-center justify-center gap-2 w-full bg-white text-primary-700 font-semibold px-5 py-2.5 rounded-full text-sm hover:bg-primary-50 transition-colors shadow-md"
+                  onClick={() => trackWhatsApp("lessons_english")}
+                >
+                  {t.lessons.ctaEnglish}
+                </a>
+              </div>
             </div>
           </FadeIn>
         </div>
