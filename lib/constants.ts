@@ -141,6 +141,8 @@ export const TRANSLATIONS = {
     lessons: {
       title: "What We'll Work On",
       subtitle: "Choose one language — or both!",
+      equalityHeadline: "Two languages, one shared passion for teaching.",
+      equalitySubtitle: "French and English lessons online, tailored to your level, your goals and your learning pace.",
       audienceBadge: "🌍 For all ages: children, teenagers and adults",
       ctaFrench: "Start learning French →",
       ctaEnglish: "Start learning English →",
@@ -158,6 +160,7 @@ export const TRANSLATIONS = {
           "Support from beginner level up to advanced levels",
           "A method based on my expertise in French as a Foreign Language (FLE) and primary education",
           "Personalized, progressive, and motivating lessons",
+          "📋 Personalised study sheets after every lesson to review what we covered and keep making progress",
         ],
       },
       english: {
@@ -172,6 +175,7 @@ export const TRANSLATIONS = {
           "Everyday English, for travel, school, or work",
           "Support from beginner level up to intermediate level (B1)",
           "Progress at your own pace, in a supportive and stress-free environment",
+          "📋 Personalised study sheets after every lesson to review what we covered and keep making progress",
         ],
       },
       footer: [
@@ -179,6 +183,19 @@ export const TRANSLATIONS = {
         "👤 1-on-1, just you and me",
         "🎯 Fully personalised — no standardised lessons",
       ],
+      followUp: {
+        title: "📚 Personalised follow-up after every lesson",
+        intro: "Because learning doesn't stop when a lesson ends, I provide each student with personalised learning materials to help them review what we've covered and continue making progress between sessions.",
+        formatsIntro: "Depending on the lesson content and each student's needs, these materials can take different forms:",
+        formats: [
+          "A simple message summarising the topics covered.",
+          "A more detailed personalised study sheet reviewing vocabulary, grammar and the key points of the lesson.",
+          "A comprehensive PDF document with explanations, examples and additional exercises to reinforce learning.",
+        ],
+        parentsTitle: "👨‍👩‍👧 Support for parents too",
+        parentsText: "For lessons with children, I also provide parents with feedback on what was covered during the session and their child's progress.",
+        parentsExtra: "Whenever needed, I can also prepare extra exercises to complete at home, allowing parents to support their child's learning and enjoy practising together.",
+      },
     },
     trial: {
       tag: "Book your free trial lesson",
@@ -293,6 +310,8 @@ export const TRANSLATIONS = {
     lessons: {
       title: "Comment se déroulent les cours ?",
       subtitle: "Choisissez votre langue — ou les deux !",
+      equalityHeadline: "Deux langues, une même passion pour l'enseignement.",
+      equalitySubtitle: "Des cours de français et d'anglais en ligne, personnalisés selon votre niveau, vos objectifs et votre rythme d'apprentissage.",
       audienceBadge: "🌍 Pour tous les âges : enfants, adolescents et adultes",
       ctaFrench: "Commencer le français →",
       ctaEnglish: "Commencer l'anglais →",
@@ -310,6 +329,7 @@ export const TRANSLATIONS = {
           "Accompagnement du niveau débutant jusqu'aux niveaux avancés",
           "Méthode basée sur mon expertise en Français Langue Étrangère (FLE) et en enseignement primaire",
           "Des cours personnalisés, progressifs et motivants",
+          "📋 Des fiches personnalisées après chaque cours pour revoir les notions abordées et poursuivre sa progression",
         ],
       },
       english: {
@@ -324,6 +344,7 @@ export const TRANSLATIONS = {
           "Anglais du quotidien, des voyages, de l'école ou du travail",
           "Accompagnement du niveau débutant jusqu'au niveau intermédiaire (B1)",
           "Une progression à votre rythme, dans une ambiance bienveillante et sans stress",
+          "📋 Des fiches personnalisées après chaque cours pour revoir les notions abordées et poursuivre sa progression",
         ],
       },
       footer: [
@@ -331,6 +352,19 @@ export const TRANSLATIONS = {
         "👤 Cours particuliers, juste vous et moi",
         "🎯 100% personnalisé — pas de cours standards",
       ],
+      followUp: {
+        title: "📚 Un suivi personnalisé après chaque cours",
+        intro: "Parce que l'apprentissage ne s'arrête pas à la fin du cours, je propose à chaque élève un support personnalisé pour l'aider à revoir les notions abordées et à progresser entre les séances.",
+        formatsIntro: "Selon le contenu du cours et les besoins de chacun, ce support peut prendre différentes formes :",
+        formats: [
+          "Un simple message récapitulatif des notions travaillées.",
+          "Une fiche personnalisée plus détaillée reprenant le vocabulaire, la grammaire et les points importants de la leçon.",
+          "Un document PDF complet avec des explications, des exemples et des exercices complémentaires pour approfondir les apprentissages.",
+        ],
+        parentsTitle: "👨‍👩‍👧 Un accompagnement également pensé pour les parents",
+        parentsText: "Pour les cours destinés aux enfants, je propose également un retour aux parents afin de les tenir informés des notions abordées pendant la séance et des progrès de leur enfant.",
+        parentsExtra: "Si besoin, je peux aussi préparer des exercices complémentaires à réaliser à la maison, pour permettre aux parents de prolonger les apprentissages et de partager ce moment avec leur enfant.",
+      },
     },
     trial: {
       tag: "Réservez votre cours d'essai gratuit",
@@ -445,6 +479,8 @@ export const TRANSLATIONS = {
     lessons: {
       title: "¿Cómo se desarrollan las clases?",
       subtitle: "Elige tu idioma — ¡o los dos!",
+      equalityHeadline: "Dos idiomas, una misma pasión por la enseñanza.",
+      equalitySubtitle: "Clases de francés e inglés online, adaptadas a tu nivel, tus objetivos y tu ritmo de aprendizaje.",
       audienceBadge: "🌍 Para todas las edades: niños, adolescentes y adultos",
       ctaFrench: "Empezar el francés →",
       ctaEnglish: "Empezar el inglés →",
@@ -462,6 +498,7 @@ export const TRANSLATIONS = {
           "Acompañamiento desde el nivel principiante hasta los niveles avanzados",
           "Metodología basada en mi experiencia en Francés Lengua Extranjera (FLE) y en enseñanza primaria",
           "Clases personalizadas, progresivas y motivadoras",
+          "📋 Fichas personalizadas después de cada clase para repasar los contenidos trabajados y seguir progresando",
         ],
       },
       english: {
@@ -476,6 +513,7 @@ export const TRANSLATIONS = {
           "Inglés del día a día, para viajar, estudiar o trabajar",
           "Acompañamiento desde el nivel principiante hasta el nivel intermedio (B1)",
           "Progresión a tu ritmo, en un ambiente de apoyo y sin estrés",
+          "📋 Fichas personalizadas después de cada clase para repasar los contenidos trabajados y seguir progresando",
         ],
       },
       footer: [
@@ -483,6 +521,19 @@ export const TRANSLATIONS = {
         "👤 Clases individuales, solo tú y yo",
         "🎯 100% personalizado — sin clases estandarizadas",
       ],
+      followUp: {
+        title: "📚 Seguimiento personalizado después de cada clase",
+        intro: "Porque el aprendizaje no termina cuando acaba la clase, preparo materiales personalizados para ayudar a cada alumno a repasar los contenidos trabajados y seguir progresando entre sesiones.",
+        formatsIntro: "Según el contenido de la clase y las necesidades de cada alumno, estos materiales pueden adoptar diferentes formatos:",
+        formats: [
+          "Un mensaje sencillo con un resumen de los temas trabajados.",
+          "Una ficha personalizada más detallada con el vocabulario, la gramática y los puntos importantes de la lección.",
+          "Un documento PDF completo con explicaciones, ejemplos y ejercicios complementarios para reforzar el aprendizaje.",
+        ],
+        parentsTitle: "👨‍👩‍👧 Un acompañamiento también pensado para las familias",
+        parentsText: "En las clases destinadas a niños, también mantengo informados a los padres sobre los contenidos trabajados durante la sesión y los progresos de sus hijos.",
+        parentsExtra: "Cuando sea necesario, puedo preparar ejercicios complementarios para realizar en casa, para que los padres puedan acompañar el aprendizaje de sus hijos y compartir este momento con ellos.",
+      },
     },
     trial: {
       tag: "Reserva tu clase de prueba gratuita",
