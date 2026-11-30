@@ -54,7 +54,7 @@ export default function Lessons() {
                 <span className="inline-flex items-center bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full mb-4">
                   {t.lessons.french.tag}
                 </span>
-                <div className="text-6xl mb-3">🇫🇷</div>
+                <img src="https://flagcdn.com/w80/fr.png" srcSet="https://flagcdn.com/w160/fr.png 2x" width={80} height={60} alt="French flag" className="mb-3 rounded-sm shadow-sm" />
                 <h3 className="font-display text-3xl font-bold mb-2">
                   {t.lessons.french.title}
                 </h3>
@@ -93,7 +93,7 @@ export default function Lessons() {
                 <span className="inline-flex items-center bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full mb-4">
                   {t.lessons.english.tag}
                 </span>
-                <div className="text-6xl mb-3">🇬🇧</div>
+                <img src="https://flagcdn.com/w80/gb.png" srcSet="https://flagcdn.com/w160/gb.png 2x" width={80} height={60} alt="British flag" className="mb-3 rounded-sm shadow-sm" />
                 <h3 className="font-display text-3xl font-bold mb-2">
                   {t.lessons.english.title}
                 </h3>
