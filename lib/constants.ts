@@ -141,6 +141,8 @@ export const TRANSLATIONS = {
     lessons: {
       title: "What We'll Work On",
       subtitle: "Choose one language — or both!",
+      equalityHeadline: "Two languages, one shared passion for teaching.",
+      equalitySubtitle: "French and English lessons online, tailored to your level, your goals and your learning pace.",
       audienceBadge: "🌍 For all ages: children, teenagers and adults",
       ctaFrench: "Start learning French →",
       ctaEnglish: "Start learning English →",
@@ -308,6 +310,8 @@ export const TRANSLATIONS = {
     lessons: {
       title: "Comment se déroulent les cours ?",
       subtitle: "Choisissez votre langue — ou les deux !",
+      equalityHeadline: "Deux langues, une même passion pour l'enseignement.",
+      equalitySubtitle: "Des cours de français et d'anglais en ligne, personnalisés selon votre niveau, vos objectifs et votre rythme d'apprentissage.",
       audienceBadge: "🌍 Pour tous les âges : enfants, adolescents et adultes",
       ctaFrench: "Commencer le français →",
       ctaEnglish: "Commencer l'anglais →",
@@ -475,6 +479,8 @@ export const TRANSLATIONS = {
     lessons: {
       title: "¿Cómo se desarrollan las clases?",
       subtitle: "Elige tu idioma — ¡o los dos!",
+      equalityHeadline: "Dos idiomas, una misma pasión por la enseñanza.",
+      equalitySubtitle: "Clases de francés e inglés online, adaptadas a tu nivel, tus objetivos y tu ritmo de aprendizaje.",
       audienceBadge: "🌍 Para todas las edades: niños, adolescentes y adultos",
       ctaFrench: "Empezar el francés →",
       ctaEnglish: "Empezar el inglés →",
