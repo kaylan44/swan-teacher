@@ -53,9 +53,9 @@ export const metadata: Metadata = {
     siteName: "Swan Lessons - French Online Teacher",
     images: [
       {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
+        url: "/og-image-v2.jpg",
+        width: 1600,
+        height: 901,
         alt: "Swan — French & English Teacher | Online Lessons",
       },
     ],
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     title: "Swan — French & English Teacher",
     description:
       "Certified French teacher offering personalized online lessons for all levels. Free 30-min trial!",
-    images: ["/og-image.jpg"],
+    images: ["/og-image-v2.jpg"],
   },
   icons: {
     icon: [
