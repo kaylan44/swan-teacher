@@ -53,9 +53,9 @@ export const metadata: Metadata = {
     siteName: "Swan Lessons - French Online Teacher",
     images: [
       {
-        url: "/og-image-v2.jpg",
-        width: 1600,
-        height: 901,
+        url: "/og-image-v3.jpg",
+        width: 1280,
+        height: 721,
         alt: "Swan — French & English Teacher | Online Lessons",
       },
     ],
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     title: "Swan — French & English Teacher",
     description:
       "Certified French teacher offering personalized online lessons for all levels. Free 30-min trial!",
-    images: ["/og-image-v2.jpg"],
+    images: ["/og-image-v3.jpg"],
   },
   icons: {
     icon: [
@@ -108,6 +108,15 @@ export default async function RootLayout({
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-VE9E1BNYXR');
+          `}
+        </Script>
+        <Script id="microsoft-clarity" strategy="afterInteractive">
+          {`
+            (function(c,l,a,r,i,t,y){
+              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+              t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+              y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "ztd3rvvryr");
           `}
         </Script>
         <script
