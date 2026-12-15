@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { DM_Sans, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import Script from "next/script";
 import { LanguageProvider } from "@/lib/LanguageContext";
 import { SiteDataProvider } from "@/lib/SiteDataContext";
@@ -98,6 +99,7 @@ export default async function RootLayout({
           <LanguageProvider>{children}</LanguageProvider>
         </SiteDataProvider>
         <Analytics />
+        <SpeedInsights />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-VE9E1BNYXR"
           strategy="afterInteractive"
