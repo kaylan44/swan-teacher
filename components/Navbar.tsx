@@ -32,6 +32,11 @@ export default function Navbar() {
     { href: "#contact", label: t.nav.contact },
   ];
 
+  // Links kept visible outside the hamburger menu on small screens
+  const quickLinks = navLinks.filter(({ href }) =>
+    ["#pricing", "#testimonials"].includes(href)
+  );
+
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
@@ -78,23 +83,53 @@ export default function Navbar() {
             </a>
           </div>
 
-          {/* Mobile hamburger */}
-          <button
-            onClick={() => setMenuOpen(!menuOpen)}
-            className="md:hidden flex flex-col gap-1.5 p-2 rounded-lg hover:bg-neutral-100 transition-colors"
-            aria-label="Toggle menu"
-          >
-            <span
-              className={`block w-5 h-0.5 bg-neutral-700 transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`}
-            />
-            <span
-              className={`block w-5 h-0.5 bg-neutral-700 transition-all duration-300 ${menuOpen ? "opacity-0" : ""}`}
-            />
-            <span
-              className={`block w-5 h-0.5 bg-neutral-700 transition-all duration-300 ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`}
-            />
-          </button>
+          {/* Mobile: quick links (when they fit), languages, hamburger */}
+          <div className="md:hidden flex items-center gap-1 sm:gap-3">
+            <nav className="hidden sm:flex items-center gap-5 mr-2">
+              {quickLinks.map(({ href, label }) => (
+                <a
+                  key={href}
+                  href={href}
+                  onClick={() => setMenuOpen(false)}
+                  className="text-sm text-neutral-600 hover:text-neutral-900 font-medium transition-colors"
+                >
+                  {label}
+                </a>
+              ))}
+            </nav>
+            <LanguageSwitcher />
+            <button
+              onClick={() => setMenuOpen(!menuOpen)}
+              className="flex flex-col gap-1.5 p-2 rounded-lg hover:bg-neutral-100 transition-colors"
+              aria-label="Toggle menu"
+              aria-expanded={menuOpen}
+            >
+              <span
+                className={`block w-5 h-0.5 bg-neutral-700 transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`}
+              />
+              <span
+                className={`block w-5 h-0.5 bg-neutral-700 transition-all duration-300 ${menuOpen ? "opacity-0" : ""}`}
+              />
+              <span
+                className={`block w-5 h-0.5 bg-neutral-700 transition-all duration-300 ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`}
+              />
+            </button>
+          </div>
         </div>
+
+        {/* Phones: quick links on their own slim row */}
+        <nav className="sm:hidden flex h-10 border-t border-neutral-200/60">
+          {quickLinks.map(({ href, label }) => (
+            <a
+              key={href}
+              href={href}
+              onClick={() => setMenuOpen(false)}
+              className="flex-1 flex items-center justify-center text-sm text-neutral-600 hover:text-primary-600 font-medium transition-colors"
+            >
+              {label}
+            </a>
+          ))}
+        </nav>
 
         {/* Mobile menu */}
         {menuOpen && (
@@ -110,7 +145,6 @@ export default function Navbar() {
               </a>
             ))}
             <div className="pt-3 border-t border-neutral-100 flex flex-col gap-2 px-3">
-              <LanguageSwitcher />
               <a
                 href={whatsappLink}
                 target="_blank"
