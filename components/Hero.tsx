@@ -44,7 +44,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center bg-gradient-to-br from-cream via-white to-rose-50 overflow-hidden pt-16"
+      className="relative min-h-screen flex items-center bg-gradient-to-br from-cream via-white to-rose-50 overflow-hidden pt-[6.5rem] sm:pt-16"
     >
       {/* Decorative blobs */}
       <div className="absolute top-20 right-0 w-96 h-96 bg-primary-100/40 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none" />

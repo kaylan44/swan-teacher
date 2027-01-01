@@ -5,6 +5,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    /* Offsets the extra quick-links row of the navbar on phones */
+    @apply scroll-pt-10 sm:scroll-pt-0;
     max-width: 100%;
     overflow-x: hidden;
   }
